@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "leancull",
+  "version": "${version}",
+  "name": "LeanCull",
+  "description": "View-cone culling, a per-server player render cap and a render distance limit for lower memory use.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.leancull.LeanCullClient"],
+    "modmenu": ["dev.leancull.gui.ModMenuIntegration"]
+  },
+  "mixins": ["leancull.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" },
+  "suggests": { "modmenu": "*", "sodium": "*" }
+}

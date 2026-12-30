@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.leancull.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["LevelExtractorMixin", "EntityRendererMixin", "BlockEntityRenderDispatcherMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
